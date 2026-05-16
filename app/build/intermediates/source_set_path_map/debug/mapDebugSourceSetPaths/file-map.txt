@@ -1,0 +1,66 @@
+com.kasthkala.app-room-ktx-2.6.1-0 C:\Users\nisha\.gradle\caches\8.13\transforms\0177de188469774ed49004a1c4a978e2\transformed\room-ktx-2.6.1\res
+com.kasthkala.app-core-ktx-1.15.0-1 C:\Users\nisha\.gradle\caches\8.13\transforms\038497490d6dbb025891ac290b57c7f6\transformed\core-ktx-1.15.0\res
+com.kasthkala.app-lifecycle-runtime-ktx-release-2 C:\Users\nisha\.gradle\caches\8.13\transforms\0974ed8f3c7e78e32a2a7eefbc1139ab\transformed\lifecycle-runtime-ktx-release\res
+com.kasthkala.app-customview-poolingcontainer-1.0.0-3 C:\Users\nisha\.gradle\caches\8.13\transforms\0d77e2abf93ac76534b14c8579bd8223\transformed\customview-poolingcontainer-1.0.0\res
+com.kasthkala.app-lifecycle-runtime-release-4 C:\Users\nisha\.gradle\caches\8.13\transforms\11bbf46431f371eaacc7fed41ce3c0ba\transformed\lifecycle-runtime-release\res
+com.kasthkala.app-activity-ktx-1.9.3-5 C:\Users\nisha\.gradle\caches\8.13\transforms\131d64bb3256c09395cc3a8d7f690c52\transformed\activity-ktx-1.9.3\res
+com.kasthkala.app-startup-runtime-1.1.1-6 C:\Users\nisha\.gradle\caches\8.13\transforms\146ae1c74ec3a182e8bc5bac64dbc8d9\transformed\startup-runtime-1.1.1\res
+com.kasthkala.app-ui-graphics-release-7 C:\Users\nisha\.gradle\caches\8.13\transforms\19723e3902d3743f67b208b4ae5dfa93\transformed\ui-graphics-release\res
+com.kasthkala.app-sqlite-2.4.0-8 C:\Users\nisha\.gradle\caches\8.13\transforms\1f68e85b0b466984a75453f8a403235b\transformed\sqlite-2.4.0\res
+com.kasthkala.app-tracing-1.2.0-9 C:\Users\nisha\.gradle\caches\8.13\transforms\2ac2aa2d65d29270f3390455b546aaf1\transformed\tracing-1.2.0\res
+com.kasthkala.app-material-icons-core-release-10 C:\Users\nisha\.gradle\caches\8.13\transforms\2b25eefde39dad423e654f34a0564c56\transformed\material-icons-core-release\res
+com.kasthkala.app-activity-compose-1.9.3-11 C:\Users\nisha\.gradle\caches\8.13\transforms\37278365cc539bc041a6ccb44c075686\transformed\activity-compose-1.9.3\res
+com.kasthkala.app-ui-geometry-release-12 C:\Users\nisha\.gradle\caches\8.13\transforms\423c37591154c71e0211b9b6c23318b5\transformed\ui-geometry-release\res
+com.kasthkala.app-datastore-preferences-release-13 C:\Users\nisha\.gradle\caches\8.13\transforms\42533461caac889f0c66b3da0f2a7079\transformed\datastore-preferences-release\res
+com.kasthkala.app-navigation-common-2.8.5-14 C:\Users\nisha\.gradle\caches\8.13\transforms\46bfd54f45f6a887f64c994ac5389e79\transformed\navigation-common-2.8.5\res
+com.kasthkala.app-animation-release-15 C:\Users\nisha\.gradle\caches\8.13\transforms\4c5ba1f7ba523d1493bcb3edca9eefc2\transformed\animation-release\res
+com.kasthkala.app-navigation-common-ktx-2.8.5-16 C:\Users\nisha\.gradle\caches\8.13\transforms\4d8cbd2fff669056e786589dc6fd9940\transformed\navigation-common-ktx-2.8.5\res
+com.kasthkala.app-material-icons-extended-release-17 C:\Users\nisha\.gradle\caches\8.13\transforms\50303c780a463ef2661c3197288d86fb\transformed\material-icons-extended-release\res
+com.kasthkala.app-profileinstaller-1.3.1-18 C:\Users\nisha\.gradle\caches\8.13\transforms\5039d77dd7dfe314299d793a16e99dda\transformed\profileinstaller-1.3.1\res
+com.kasthkala.app-savedstate-ktx-1.2.1-19 C:\Users\nisha\.gradle\caches\8.13\transforms\537d06e3af7a389c009f20d7a8091d45\transformed\savedstate-ktx-1.2.1\res
+com.kasthkala.app-ui-unit-release-20 C:\Users\nisha\.gradle\caches\8.13\transforms\53c9652e8c09d7b43b228edf4a67376c\transformed\ui-unit-release\res
+com.kasthkala.app-lifecycle-viewmodel-compose-release-21 C:\Users\nisha\.gradle\caches\8.13\transforms\582d41835e1e637ced2cc7ac53feb963\transformed\lifecycle-viewmodel-compose-release\res
+com.kasthkala.app-navigation-runtime-2.8.5-22 C:\Users\nisha\.gradle\caches\8.13\transforms\5b5d569bd9d486183d86a60488a10257\transformed\navigation-runtime-2.8.5\res
+com.kasthkala.app-foundation-release-23 C:\Users\nisha\.gradle\caches\8.13\transforms\5f2d67ff9b191b4be30b56d9a50143ec\transformed\foundation-release\res
+com.kasthkala.app-lifecycle-viewmodel-release-24 C:\Users\nisha\.gradle\caches\8.13\transforms\69ffc3db60eb9bd631faf9f9e0dd04d4\transformed\lifecycle-viewmodel-release\res
+com.kasthkala.app-activity-1.9.3-25 C:\Users\nisha\.gradle\caches\8.13\transforms\717305952f2448b6cf511f654a4c2aca\transformed\activity-1.9.3\res
+com.kasthkala.app-ui-util-release-26 C:\Users\nisha\.gradle\caches\8.13\transforms\7bc7515cb30e4536121240774fd46e4f\transformed\ui-util-release\res
+com.kasthkala.app-room-runtime-2.6.1-27 C:\Users\nisha\.gradle\caches\8.13\transforms\7c97b5a467feed5d14d7b4854740bb78\transformed\room-runtime-2.6.1\res
+com.kasthkala.app-ui-release-28 C:\Users\nisha\.gradle\caches\8.13\transforms\7e80164afa01a0cfdd9a200e1d3a2d01\transformed\ui-release\res
+com.kasthkala.app-datastore-core-release-29 C:\Users\nisha\.gradle\caches\8.13\transforms\82321e83bbcdeed46385601920e13537\transformed\datastore-core-release\res
+com.kasthkala.app-navigation-runtime-ktx-2.8.5-30 C:\Users\nisha\.gradle\caches\8.13\transforms\84e67b13bfa2c4cf484f70a9462ebd53\transformed\navigation-runtime-ktx-2.8.5\res
+com.kasthkala.app-ui-tooling-release-31 C:\Users\nisha\.gradle\caches\8.13\transforms\8dd496ea1e62f5f146e1f1cb4c43379b\transformed\ui-tooling-release\res
+com.kasthkala.app-sqlite-framework-2.4.0-32 C:\Users\nisha\.gradle\caches\8.13\transforms\9053c66a1cef456ae0ef575b6458676b\transformed\sqlite-framework-2.4.0\res
+com.kasthkala.app-emoji2-1.3.0-33 C:\Users\nisha\.gradle\caches\8.13\transforms\90f9989519a3c8ce96f1c1ed633f8703\transformed\emoji2-1.3.0\res
+com.kasthkala.app-lifecycle-viewmodel-savedstate-2.8.7-34 C:\Users\nisha\.gradle\caches\8.13\transforms\9144484d48a7415be46669f6f1a8fc47\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.kasthkala.app-core-1.15.0-35 C:\Users\nisha\.gradle\caches\8.13\transforms\927290ecddd5175c8dfe3209a5d9fca0\transformed\core-1.15.0\res
+com.kasthkala.app-foundation-layout-release-36 C:\Users\nisha\.gradle\caches\8.13\transforms\9786b8efddf979111c84b38a5477b23f\transformed\foundation-layout-release\res
+com.kasthkala.app-ui-tooling-data-release-37 C:\Users\nisha\.gradle\caches\8.13\transforms\980a8b5920b8a334285b8b3c0a5c08f9\transformed\ui-tooling-data-release\res
+com.kasthkala.app-datastore-release-38 C:\Users\nisha\.gradle\caches\8.13\transforms\9fdad92759ad184bc4060902e25501f3\transformed\datastore-release\res
+com.kasthkala.app-lifecycle-viewmodel-ktx-2.8.7-39 C:\Users\nisha\.gradle\caches\8.13\transforms\a21c80a0f80d27980464b1c2ae62bfae\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.kasthkala.app-appcompat-resources-1.6.1-40 C:\Users\nisha\.gradle\caches\8.13\transforms\a5e674b5198ff9134786bbbb79082637\transformed\appcompat-resources-1.6.1\res
+com.kasthkala.app-ui-text-release-41 C:\Users\nisha\.gradle\caches\8.13\transforms\a74909cbd982e7365c7bfc602429c977\transformed\ui-text-release\res
+com.kasthkala.app-material-ripple-release-42 C:\Users\nisha\.gradle\caches\8.13\transforms\a85bf14007ffb1f73c02b975e42ed75e\transformed\material-ripple-release\res
+com.kasthkala.app-graphics-path-1.0.1-43 C:\Users\nisha\.gradle\caches\8.13\transforms\aea364c0f2270a8a4cddc0e3de46f2ac\transformed\graphics-path-1.0.1\res
+com.kasthkala.app-lifecycle-livedata-core-2.8.7-44 C:\Users\nisha\.gradle\caches\8.13\transforms\afb4de443f8571d5002e2e755ef14cae\transformed\lifecycle-livedata-core-2.8.7\res
+com.kasthkala.app-navigation-compose-2.8.5-45 C:\Users\nisha\.gradle\caches\8.13\transforms\b211f6d8af41c9acc1f9e280c8537e78\transformed\navigation-compose-2.8.5\res
+com.kasthkala.app-material-release-46 C:\Users\nisha\.gradle\caches\8.13\transforms\b393137e242984e21294eb26542f4f83\transformed\material-release\res
+com.kasthkala.app-animation-core-release-47 C:\Users\nisha\.gradle\caches\8.13\transforms\c4e34da2983e235c7244a84ffd6a160b\transformed\animation-core-release\res
+com.kasthkala.app-savedstate-1.2.1-48 C:\Users\nisha\.gradle\caches\8.13\transforms\ca7a280c99b0e3f93f3fe3fe611ed433\transformed\savedstate-1.2.1\res
+com.kasthkala.app-material3-release-49 C:\Users\nisha\.gradle\caches\8.13\transforms\d1d3959080299be4e60613a10b81576f\transformed\material3-release\res
+com.kasthkala.app-coil-base-2.7.0-50 C:\Users\nisha\.gradle\caches\8.13\transforms\d8978b551553f07133fabb723a2f9d9b\transformed\coil-base-2.7.0\res
+com.kasthkala.app-annotation-experimental-1.4.1-51 C:\Users\nisha\.gradle\caches\8.13\transforms\dbda572dfdf0b60730ce754326a2082c\transformed\annotation-experimental-1.4.1\res
+com.kasthkala.app-runtime-release-52 C:\Users\nisha\.gradle\caches\8.13\transforms\df280e04a8f0d24849310c82de73bed9\transformed\runtime-release\res
+com.kasthkala.app-ui-tooling-preview-release-53 C:\Users\nisha\.gradle\caches\8.13\transforms\e54e6b54fded0d6a0e7d40e18801ac84\transformed\ui-tooling-preview-release\res
+com.kasthkala.app-core-runtime-2.2.0-54 C:\Users\nisha\.gradle\caches\8.13\transforms\e5eda2179fee12648fef1c0f0b46aa78\transformed\core-runtime-2.2.0\res
+com.kasthkala.app-runtime-saveable-release-55 C:\Users\nisha\.gradle\caches\8.13\transforms\f11203c14956d6deebcf8e9ed3880d8f\transformed\runtime-saveable-release\res
+com.kasthkala.app-lifecycle-process-2.8.7-56 C:\Users\nisha\.gradle\caches\8.13\transforms\f6bf815416f7651a69f2f4dffddee0e7\transformed\lifecycle-process-2.8.7\res
+com.kasthkala.app-lifecycle-runtime-compose-release-57 C:\Users\nisha\.gradle\caches\8.13\transforms\f7ad31c32a668ba501835f0c35a9808b\transformed\lifecycle-runtime-compose-release\res
+com.kasthkala.app-pngs-58 C:\Users\nisha\Desktop\Kasth Kala\app\build\generated\res\pngs\debug
+com.kasthkala.app-resValues-59 C:\Users\nisha\Desktop\Kasth Kala\app\build\generated\res\resValues\debug
+com.kasthkala.app-updated_navigation_xml-60 C:\Users\nisha\Desktop\Kasth Kala\app\build\generated\updated_navigation_xml\debug
+com.kasthkala.app-packageDebugResources-61 C:\Users\nisha\Desktop\Kasth Kala\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.kasthkala.app-packageDebugResources-62 C:\Users\nisha\Desktop\Kasth Kala\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.kasthkala.app-debug-63 C:\Users\nisha\Desktop\Kasth Kala\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.kasthkala.app-debug-64 C:\Users\nisha\Desktop\Kasth Kala\app\src\debug\res
+com.kasthkala.app-main-65 C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foreground: stylized wood chisel / "K" lettermark -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White "K" lettermark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,28 L46,28 L46,54 L62,28 L72,28 L56,56 L73,80 L62,80 L46,57 L46,80 L38,80 Z" />
+</vector>

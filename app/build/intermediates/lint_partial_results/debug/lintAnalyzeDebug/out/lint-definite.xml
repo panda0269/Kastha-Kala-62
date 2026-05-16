@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.13.2" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 36"
+            oldString="35"
+            replacement="36"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="15"
+            column="9"
+            startOffset="322"
+            endLine="15"
+            endColumn="23"
+            endOffset="336"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 8.13 is available: 8.14.5">
+        <fix-replace
+            description="Update to 8.14.5"
+            oldString="8.13"
+            replacement="8.14.5"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="79"
+            endOffset="143"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 8.13.2 is available: 9.2.1">
+        <fix-replace
+            description="Replace with 9.2.1"
+            family="Update versions"
+            oldString="8.13.2"
+            replacement="9.2.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="15"
+            endOffset="25"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.2.1"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdkVersion` than 35 is available: 36">
+        <fix-replace
+            description="Set compileSdkVersion to 36"
+            oldString="35"
+            replacement="36"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="10"
+            column="5"
+            startOffset="213"
+            endLine="10"
+            endColumn="20"
+            endOffset="228"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.devtools.ksp than 2.0.21-1.0.27 is available: 2.0.21-1.0.28">
+        <fix-replace
+            description="Change to 2.0.21-1.0.28"
+            family="Update versions"
+            oldString="2.0.21-1.0.27"
+            replacement="2.0.21-1.0.28"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="4"
+            column="7"
+            startOffset="50"
+            endLine="4"
+            endColumn="22"
+            endOffset="65"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.15.0 is available: 1.18.0">
+        <fix-replace
+            description="Change to 1.18.0"
+            family="Update versions"
+            oldString="1.15.0"
+            replacement="1.18.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="5"
+            column="11"
+            startOffset="76"
+            endLine="5"
+            endColumn="19"
+            endOffset="84"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.10.0">
+        <fix-replace
+            description="Change to 2.10.0"
+            family="Update versions"
+            oldString="2.8.7"
+            replacement="2.10.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="6"
+            column="13"
+            startOffset="97"
+            endLine="6"
+            endColumn="20"
+            endOffset="104"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.10.0">
+        <fix-replace
+            description="Change to 2.10.0"
+            family="Update versions"
+            oldString="2.8.7"
+            replacement="2.10.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="6"
+            column="13"
+            startOffset="97"
+            endLine="6"
+            endColumn="20"
+            endOffset="104"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity-compose than 1.9.3 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.9.3"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="7"
+            column="19"
+            startOffset="123"
+            endLine="7"
+            endColumn="26"
+            endOffset="130"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2024.12.01 is available: 2026.05.00">
+        <fix-replace
+            description="Change to 2026.05.00"
+            family="Update versions"
+            oldString="2024.12.01"
+            replacement="2026.05.00"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="8"
+            column="14"
+            startOffset="144"
+            endLine="8"
+            endColumn="26"
+            endOffset="156"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-compose than 2.8.5 is available: 2.9.8">
+        <fix-replace
+            description="Change to 2.9.8"
+            family="Update versions"
+            oldString="2.8.5"
+            replacement="2.9.8"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="9"
+            column="21"
+            startOffset="177"
+            endLine="9"
+            endColumn="28"
+            endOffset="184"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4">
+        <fix-replace
+            description="Change to 2.8.4"
+            family="Update versions"
+            oldString="2.6.1"
+            replacement="2.8.4"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="10"
+            column="8"
+            startOffset="192"
+            endLine="10"
+            endColumn="15"
+            endOffset="199"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4">
+        <fix-replace
+            description="Change to 2.8.4"
+            family="Update versions"
+            oldString="2.6.1"
+            replacement="2.8.4"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="10"
+            column="8"
+            startOffset="192"
+            endLine="10"
+            endColumn="15"
+            endOffset="199"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4">
+        <fix-replace
+            description="Change to 2.8.4"
+            family="Update versions"
+            oldString="2.6.1"
+            replacement="2.8.4"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="10"
+            column="8"
+            startOffset="192"
+            endLine="10"
+            endColumn="15"
+            endOffset="199"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.2.1">
+        <fix-replace
+            description="Change to 1.2.1"
+            family="Update versions"
+            oldString="1.1.1"
+            replacement="1.2.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="11"
+            column="24"
+            startOffset="223"
+            endLine="11"
+            endColumn="31"
+            endOffset="230"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.android than 2.0.21 is available: 2.3.21">
+        <fix-replace
+            description="Change to 2.3.21"
+            family="Update versions"
+            oldString="2.0.21"
+            replacement="2.3.21"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="35"
+            endLine="3"
+            endColumn="18"
+            endOffset="43"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.0.21 is available: 2.3.21">
+        <fix-replace
+            description="Change to 2.3.21"
+            family="Update versions"
+            oldString="2.0.21"
+            replacement="2.3.21"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="35"
+            endLine="3"
+            endColumn="18"
+            endOffset="43"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.9.0 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.9.0"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/Kasth Kala/gradle/libs.versions.toml"
+            line="13"
+            column="14"
+            startOffset="259"
+            endLine="13"
+            endColumn="21"
+            endOffset="266"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Optional Modifier parameter should have a default value of `Modifier`">
+        <fix-replace
+            description="Change default value to Modifier"
+            robot="true"
+            independent="true"
+            oldString="Modifier.fillMaxWidth()"
+            replacement="Modifier"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kasthkala/app/ui/estimator/EstimatorScreen.kt"
+                startOffset="10610"
+                endOffset="10654"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kasthkala/app/ui/estimator/EstimatorScreen.kt"
+            line="233"
+            column="5"
+            startOffset="10610"
+            endLine="233"
+            endColumn="13"
+            endOffset="10618"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Optional Modifier parameter should have a default value of `Modifier`">
+        <fix-replace
+            description="Change default value to Modifier"
+            robot="true"
+            independent="true"
+            oldString="Modifier.fillMaxWidth()"
+            replacement="Modifier"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kasthkala/app/ui/quote/QuoteScreen.kt"
+                startOffset="11760"
+                endOffset="11804"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kasthkala/app/ui/quote/QuoteScreen.kt"
+            line="265"
+            column="5"
+            startOffset="11760"
+            endLine="265"
+            endColumn="13"
+            endOffset="11768"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <fix-data file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26" folderName="mipmap-anydpi" requiresApi="26"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26"/>
+    </incident>
+
+    <incident
+        id="MonochromeLauncherIcon"
+        severity="warning"
+        message="The application adaptive icon is missing a monochrome tag">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26/ic_launcher.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="5"
+            endColumn="17"
+            endOffset="272"/>
+    </incident>
+
+    <incident
+        id="MonochromeLauncherIcon"
+        severity="warning"
+        message="The application adaptive roundIcon is missing a monochrome tag">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26/ic_launcher_round.xml"
+            line="2"
+            column="1"
+            startOffset="39"
+            endLine="5"
+            endColumn="17"
+            endOffset="272"/>
+    </incident>
+
+</incidents>

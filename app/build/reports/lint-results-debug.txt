@@ -1,0 +1,318 @@
+C:\Users\nisha\Desktop\Kasth Kala\app\build.gradle.kts:15: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 35
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdkVersion specifies that it has been tested with,
+   various compatibility modes kick in. This ensures that your application
+   continues to work, but it may look out of place. For example, if the
+   targetSdkVersion is less than 14, your app may get an option button in the
+   UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\AndroidManifest.xml:6: Warning: Your app is currently not handling Selected Photos Access introduced in Android 14+ [SelectedPhotoAccess]
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SelectedPhotoAccess":
+   Selected Photo Access is a new ability for users to share partial access to
+   their photo library when apps request access to their device storage on
+   Android 14+.
+
+   Instead of letting the system manage the selection lifecycle, we recommend
+   you adapt your app to handle partial access to the photo library.
+
+   https://developer.android.com/about/versions/14/changes/partial-photo-video-access
+
+C:\Users\nisha\Desktop\Kasth Kala\gradle\wrapper\gradle-wrapper.properties:3: Warning: A newer version of Gradle than 8.13 is available: 8.14.5 [AndroidGradlePluginVersion]
+distributionUrl=https\://services.gradle.org/distributions/gradle-8.13-bin.zip
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:2: Warning: A newer version of com.android.application than 8.13.2 is available: 9.2.1 [AndroidGradlePluginVersion]
+agp = "8.13.2"
+      ~~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+C:\Users\nisha\Desktop\Kasth Kala\app\build.gradle.kts:10: Warning: A newer version of compileSdkVersion than 35 is available: 36 [GradleDependency]
+    compileSdk = 35
+    ~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:4: Warning: A newer version of com.google.devtools.ksp than 2.0.21-1.0.27 is available: 2.0.21-1.0.28 [GradleDependency]
+ksp = "2.0.21-1.0.27"
+      ~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:5: Warning: A newer version of androidx.core:core-ktx than 1.15.0 is available: 1.18.0 [GradleDependency]
+coreKtx = "1.15.0"
+          ~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:6: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.10.0 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:6: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.8.7 is available: 2.10.0 [GradleDependency]
+lifecycle = "2.8.7"
+            ~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:7: Warning: A newer version of androidx.activity:activity-compose than 1.9.3 is available: 1.13.0 [GradleDependency]
+activityCompose = "1.9.3"
+                  ~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:8: Warning: A newer version of androidx.compose:compose-bom than 2024.12.01 is available: 2026.05.00 [GradleDependency]
+composeBom = "2024.12.01"
+             ~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:9: Warning: A newer version of androidx.navigation:navigation-compose than 2.8.5 is available: 2.9.8 [GradleDependency]
+navigationCompose = "2.8.5"
+                    ~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:10: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4 [GradleDependency]
+room = "2.6.1"
+       ~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:10: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4 [GradleDependency]
+room = "2.6.1"
+       ~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:10: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4 [GradleDependency]
+room = "2.6.1"
+       ~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:11: Warning: A newer version of androidx.datastore:datastore-preferences than 1.1.1 is available: 1.2.1 [GradleDependency]
+datastorePreferences = "1.1.1"
+                       ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:3: Warning: A newer version of org.jetbrains.kotlin.android than 2.0.21 is available: 2.3.21 [NewerVersionAvailable]
+kotlin = "2.0.21"
+         ~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:3: Warning: A newer version of org.jetbrains.kotlin.plugin.compose than 2.0.21 is available: 2.3.21 [NewerVersionAvailable]
+kotlin = "2.0.21"
+         ~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\gradle\libs.versions.toml:13: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.9.0 is available: 1.11.0 [NewerVersionAvailable]
+coroutines = "1.9.0"
+             ~~~~~~~
+
+   Explanation for issues of type "NewerVersionAvailable":
+   This detector checks with a central repository to see if there are newer
+   versions available for the dependencies used by this project. This is
+   similar to the GradleDependency check, which checks for newer versions
+   available in the Android SDK tools and libraries, but this works with any
+   MavenCentral dependency, and connects to the library every time, which
+   makes it more flexible but also much slower.
+
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\java\com\kasthkala\app\ui\estimator\EstimatorScreen.kt:233: Warning: Optional Modifier parameter should have a default value of Modifier [ModifierParameter from androidx.compose.ui]
+    modifier: Modifier = Modifier.fillMaxWidth(),
+    ~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\java\com\kasthkala\app\ui\quote\QuoteScreen.kt:265: Warning: Optional Modifier parameter should have a default value of Modifier [ModifierParameter from androidx.compose.ui]
+    modifier: Modifier = Modifier.fillMaxWidth(),
+    ~~~~~~~~
+
+   Explanation for issues of type "ModifierParameter":
+   The first (or only) Modifier parameter in a Composable function should
+   follow the following rules:
+   - Be named modifier
+   - Have a type of Modifier
+   - Either have no default value, or have a default value of Modifier
+   - If optional, be the first optional parameter in the parameter list
+
+   Vendor: Jetpack Compose
+   Identifier: androidx.compose.ui
+   Feedback: https://issuetracker.google.com/issues/new?component=612128
+
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\AndroidManifest.xml:5: Error: Permission exists without corresponding hardware <uses-feature android:name="android.hardware.camera" required="false"> tag [PermissionImpliesUnsupportedChromeOsHardware]
+    <uses-permission android:name="android.permission.CAMERA" />
+     ~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "PermissionImpliesUnsupportedChromeOsHardware":
+   The <uses-permission> element should not require a permission that implies
+   an unsupported large screen hardware feature. Google Play assumes that
+   certain hardware related permissions indicate that the underlying hardware
+   features are required by default. To fix the issue, consider declaring the
+   corresponding <uses-feature> element with required="false" attribute.
+
+   https://developer.android.com/topic/arc/manifest.html#implied-features
+
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:4: Warning: The resource R.string.catalog appears to be unused [UnusedResources]
+    <string name="catalog">Catalog</string>
+            ~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:5: Warning: The resource R.string.estimator appears to be unused [UnusedResources]
+    <string name="estimator">Estimator</string>
+            ~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:6: Warning: The resource R.string.quote appears to be unused [UnusedResources]
+    <string name="quote">Quote</string>
+            ~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:7: Warning: The resource R.string.portfolio appears to be unused [UnusedResources]
+    <string name="portfolio">Portfolio</string>
+            ~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:8: Warning: The resource R.string.search_designs appears to be unused [UnusedResources]
+    <string name="search_designs">Search designs…</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:9: Warning: The resource R.string.estimate appears to be unused [UnusedResources]
+    <string name="estimate">Estimate</string>
+            ~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:10: Warning: The resource R.string.calculate appears to be unused [UnusedResources]
+    <string name="calculate">Calculate</string>
+            ~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:11: Warning: The resource R.string.add_to_quote appears to be unused [UnusedResources]
+    <string name="add_to_quote">Add to Quote</string>
+            ~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:12: Warning: The resource R.string.save_quote appears to be unused [UnusedResources]
+    <string name="save_quote">Save Quote</string>
+            ~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:13: Warning: The resource R.string.saved_quotes appears to be unused [UnusedResources]
+    <string name="saved_quotes">Saved Quotes</string>
+            ~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:14: Warning: The resource R.string.my_portfolio appears to be unused [UnusedResources]
+    <string name="my_portfolio">My Portfolio</string>
+            ~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:15: Warning: The resource R.string.add_photo appears to be unused [UnusedResources]
+    <string name="add_photo">Add Photo</string>
+            ~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:16: Warning: The resource R.string.delete appears to be unused [UnusedResources]
+    <string name="delete">Delete</string>
+            ~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:17: Warning: The resource R.string.cancel appears to be unused [UnusedResources]
+    <string name="cancel">Cancel</string>
+            ~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:18: Warning: The resource R.string.total appears to be unused [UnusedResources]
+    <string name="total">Total</string>
+            ~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:19: Warning: The resource R.string.material_cost appears to be unused [UnusedResources]
+    <string name="material_cost">Material Cost</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:20: Warning: The resource R.string.labor_cost appears to be unused [UnusedResources]
+    <string name="labor_cost">Labor Cost</string>
+            ~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:21: Warning: The resource R.string.polish_cost appears to be unused [UnusedResources]
+    <string name="polish_cost">Polish / Finish Cost</string>
+            ~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:22: Warning: The resource R.string.hardware_cost appears to be unused [UnusedResources]
+    <string name="hardware_cost">Hardware Cost</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:23: Warning: The resource R.string.profit_margin appears to be unused [UnusedResources]
+    <string name="profit_margin">Profit Margin</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:24: Warning: The resource R.string.customer_name appears to be unused [UnusedResources]
+    <string name="customer_name">Customer Name</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:25: Warning: The resource R.string.design_name appears to be unused [UnusedResources]
+    <string name="design_name">Design Name</string>
+            ~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:26: Warning: The resource R.string.length appears to be unused [UnusedResources]
+    <string name="length">Length</string>
+            ~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:27: Warning: The resource R.string.width appears to be unused [UnusedResources]
+    <string name="width">Width</string>
+            ~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:28: Warning: The resource R.string.height appears to be unused [UnusedResources]
+    <string name="height">Height</string>
+            ~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:29: Warning: The resource R.string.wood_type appears to be unused [UnusedResources]
+    <string name="wood_type">Wood Type</string>
+            ~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:30: Warning: The resource R.string.surface_area appears to be unused [UnusedResources]
+    <string name="surface_area">Surface Area</string>
+            ~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:31: Warning: The resource R.string.sheets_needed appears to be unused [UnusedResources]
+    <string name="sheets_needed">Sheets Needed</string>
+            ~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:32: Warning: The resource R.string.estimation_result appears to be unused [UnusedResources]
+    <string name="estimation_result">Estimation Result</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:33: Warning: The resource R.string.no_designs_found appears to be unused [UnusedResources]
+    <string name="no_designs_found">No designs found</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:34: Warning: The resource R.string.no_quotes appears to be unused [UnusedResources]
+    <string name="no_quotes">No saved quotes yet</string>
+            ~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:35: Warning: The resource R.string.no_portfolio appears to be unused [UnusedResources]
+    <string name="no_portfolio">No photos yet</string>
+            ~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:36: Warning: The resource R.string.modern_furniture_designs appears to be unused [UnusedResources]
+    <string name="modern_furniture_designs">Modern Furniture Designs</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:37: Warning: The resource R.string.description appears to be unused [UnusedResources]
+    <string name="description">Description</string>
+            ~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:38: Warning: The resource R.string.default_dimensions appears to be unused [UnusedResources]
+    <string name="default_dimensions">Default Dimensions</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\values\strings.xml:39: Warning: The resource R.string.estimate_this_design appears to be unused [UnusedResources]
+    <string name="estimate_this_design">Estimate This Design</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:2: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+C:\Users\nisha\Desktop\Kasth Kala\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml:2: Warning: The application adaptive roundIcon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   If android:roundIcon and android:icon are both in your manifest, you must
+   either remove the reference to android:roundIcon if it is not needed; or,
+   supply the monochrome icon in the drawable defined by the android:roundIcon
+   and android:icon attribute.
+
+   For example, if android:roundIcon and android:icon are both in the
+   manifest, a launcher might choose to use android:roundIcon over
+   android:icon to display the adaptive app icon. Therefore, your themed
+   application iconwill not show if your monochrome attribute is not also
+   specified in android:roundIcon.
+
+1 error, 60 warnings

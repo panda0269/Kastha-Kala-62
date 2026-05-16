@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_photo">ಫೋಟೋ ಸೇರಿಸಿ</string>
+    <string name="add_to_quote">ಉದ್ಧರಣಕ್ಕೆ ಸೇರಿಸಿ</string>
+    <string name="app_name">ಕಾಷ್ಠ ಕಲಾ</string>
+    <string name="calculate">ಲೆಕ್ಕ ಹಾಕಿ</string>
+    <string name="cancel">ರದ್ದು</string>
+    <string name="catalog">ಕ್ಯಾಟಲಾಗ್</string>
+    <string name="customer_name">ಗ್ರಾಹಕ ಹೆಸರು</string>
+    <string name="default_dimensions">ಅಳತೆಗಳು</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="description">ವಿವರಣೆ</string>
+    <string name="design_name">ವಿನ್ಯಾಸ ಹೆಸರು</string>
+    <string name="estimate">ಅಂದಾಜು</string>
+    <string name="estimate_this_design">ಈ ವಿನ್ಯಾಸಕ್ಕೆ ಅಂದಾಜು ಮಾಡಿ</string>
+    <string name="estimation_result">ಅಂದಾಜು ಫಲಿತಾಂಶ</string>
+    <string name="estimator">ಅಂದಾಜು</string>
+    <string name="hardware_cost">ಹಾರ್ಡ್‌ವೇರ್ ವೆಚ್ಚ</string>
+    <string name="height">ಎತ್ತರ</string>
+    <string name="labor_cost">ಕಾರ್ಮಿಕ ವೆಚ್ಚ</string>
+    <string name="length">ಉದ್ದ</string>
+    <string name="material_cost">ಮರದ ವೆಚ್ಚ</string>
+    <string name="modern_furniture_designs">ಆಧುನಿಕ ಮರಗೆಲಸ ವಿನ್ಯಾಸಗಳು</string>
+    <string name="my_portfolio">ನನ್ನ ಪೋರ್ಟ್‌ಫೋಲಿಯೊ</string>
+    <string name="no_designs_found">ಯಾವುದೂ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="no_portfolio">ಯಾವುದೇ ಫೋಟೋ ಇಲ್ಲ</string>
+    <string name="no_quotes">ಯಾವುದೇ ಉದ್ಧರಣ ಇಲ್ಲ</string>
+    <string name="polish_cost">ಪಾಲಿಶ್ ವೆಚ್ಚ</string>
+    <string name="portfolio">ಪೋರ್ಟ್‌ಫೋಲಿಯೊ</string>
+    <string name="profit_margin">ಲಾಭ ಮಾರ್ಜಿನ್</string>
+    <string name="quote">ಉದ್ಧರಣ</string>
+    <string name="save_quote">ಉದ್ಧರಣ ಉಳಿಸಿ</string>
+    <string name="saved_quotes">ಉಳಿಸಿದ ಉದ್ಧರಣಗಳು</string>
+    <string name="search_designs">ವಿನ್ಯಾಸ ಹುಡುಕಿ…</string>
+    <string name="sheets_needed">ಶೀಟ್ ಸಂಖ್ಯೆ</string>
+    <string name="surface_area">ಮೇಲ್ಮೈ ವಿಸ್ತೀರ್ಣ</string>
+    <string name="total">ಒಟ್ಟು</string>
+    <string name="width">ಅಗಲ</string>
+    <string name="wood_type">ಮರದ ಪ್ರಕಾರ</string>
+</resources>
